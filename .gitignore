@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+out/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+config.json
+auth.json
+*.key
+*.pem
+*.cert
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database / memory storage
+*.db
+*.sqlite
+*.sqlite3
+memory/store/
+data/
+
+# Playwright / browser artifacts
+playwright-report/
+test-results/
+.playwright/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Temp files
+tmp/
+temp/
+.cache/
+
+# Screenshots / output
+screenshots/
+output/reports/
+*.png
+*.jpg
+
+# Pentest session data (sensitive)
+sessions/
+loot/
+reports/
+scan-results/

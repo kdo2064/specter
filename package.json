@@ -1,0 +1,59 @@
+{
+  "name": "specter-ai",
+  "version": "1.0.0",
+  "description": "Autonomous AI-powered penetration testing CLI agent",
+  "type": "module",
+  "bin": {
+    "specter": "./src/cli.js"
+  },
+  "main": "./src/cli.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "dev": "node --watch src/cli.js",
+    "test": "node --test tests/",
+    "install-tools": "bash install.sh"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "conf": "^13.0.0",
+    "inquirer": "^10.1.8",
+    "js-yaml": "^4.1.0",
+    "node-fetch": "^3.3.2",
+    "ora": "^8.1.0",
+    "playwright": "^1.44.0",
+    "uuid": "^10.0.0",
+    "zod": "^3.23.8",
+    "node-telegram-bot-api": "^0.66.0",
+
+    "node-pty": "^1.0.0",
+    "eventemitter3": "^5.0.1",
+    "p-limit": "^6.1.0",
+    "p-retry": "^6.2.0",
+    "figures": "^6.1.0",
+    "strip-ansi": "^7.1.0",
+    "string-width": "^7.2.0",
+    "cli-table3": "^0.6.4",
+    "boxen": "^8.0.1",
+    "gradient-string": "^3.0.0",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "keywords": [
+    "pentest",
+    "security",
+    "hacking",
+    "ai",
+    "autonomous",
+    "kali",
+    "red-team"
+  ],
+  "author": "specter-ai",
+  "license": "MIT"
+}
